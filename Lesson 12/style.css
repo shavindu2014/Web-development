@@ -1,0 +1,34 @@
+.static{
+    border: 5px solid orangered;
+    position:static;
+}
+
+.relative{
+    border: 5px solid blue;
+    position:relative;
+    top:10px;
+    left:5px;
+}
+
+.parent{
+    position:relative;
+    border:5px solid purple;
+    height:40px;
+}
+.absolute{
+    border:5px solid mediumpurple;
+    position:absolute;
+    right:0;
+}
+
+.fixed{
+    border:5px solid green;
+    position:fixed;
+    bottom:0;
+}
+
+.sticky{
+    border:5px solid teal;
+    position:sticky;
+    top:0;
+}
