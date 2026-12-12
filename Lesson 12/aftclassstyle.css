@@ -1,0 +1,51 @@
+html{
+    color:forestgreen;
+    font-weight:bold;
+}
+
+h1{
+    color:forestgreen;
+}
+
+.static{
+    border: 5px solid forestgreen;
+    position:static;
+}
+
+.relative{
+    border: 5px solid forestgreen;
+    position:relative;
+    top:10px;
+    left:5px;
+}
+
+.parent{
+    position:relative;
+    border:5px solid forestgreen;
+    height:40px;
+}
+
+.absolute{
+    border:5px solid rgb(216, 168, 9);
+    position:absolute;
+    right:0;
+    color:rgb(216, 168, 9);
+}
+
+.fixed{
+    border:5px solid red;
+    position:fixed;
+    bottom:0;
+    color:red;
+}
+
+.sticky{
+    border:5px solid forestgreen;
+    position:sticky;
+    top:0;
+}
+
+.sticky a{
+    color: forestgreen;
+    text-decoration: none;
+}
