@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Animal Safari</title>
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+         <style>
+          .safari-slide{
+            height:200px;
+            text-align:center;
+            padding-top:70px
+          }
+         </style>
+    </head>
+    <body>
+     <div id="carouselExample" class="carousel carousel-overlay slide">
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active safari-slide bg-muted-success">
+      <h4>Forest</h4>
+    </div>
+    <div class="carousel-item safari-slide bg-muted-warning">
+      <h4>Desert</h4> 
+    </div>
+    <div class="carousel-item safari-slide bg-muted-info">
+      <h4>Ocean</h4>
+    </div>
+  </div>
+  <div class="carousel-overlay-controls">
+    <div>
+      <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+  </div>
+</div>
+
+   <nav id="navbar-example2" class="navbar bg-1 px-3 mb-3">
+  <a class="navbar-brand" href="#">Animal Safari</a>
+  <ul class="nav nav-pills">
+    <li class="nav-item">
+      <a class="nav-link" href="#forest">Forest</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#desert">Desert</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#ocean">Ocean</a>
+    </li>
+  </ul>
+</nav>
+<div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" class="scrollspy-example bg-1 p-3 rounded-2" tabindex="0">
+  <div class="container">
+    <section id="forest" class="bg-muted-success p-5 my-5">
+        <h4>Forest Safari</h4>
+        <p>Explore tall trees and discover tigers, elephants, and monkeys!</p>
+    </section>
+
+      <section id="desert" class="bg-muted-warning p-5 my-5">
+        <h4>Desert Safari</h4>
+        <p>Trek across the sand dunes and spot camels, lizards, and desert foxes!</p>
+    </section>
+
+    <section id="ocean" class="bg-muted-info p-5 my-5">
+        <h4>Ocean Safari</h4>
+        <p>Dive deep and meet dolphins, sharks, and colourful clownfish!</p>
+    </section>
+  </div>
+</div>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    </body>
+</html>
