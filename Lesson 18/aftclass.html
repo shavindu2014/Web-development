@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Jungle Explorer</title>
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+         <style>
+          .jungle-slide{
+            height:200px;
+            text-align:center;
+            padding-top:70px
+          }
+         </style>
+    </head>
+    <body>
+     <div id="carouselExample" class="carousel carousel-overlay slide">
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active jungle-slide bg-subtle-success">
+      <h4>Tropical Rainforest</h4>
+    </div>
+    <div class="carousel-item jungle-slide bg-subtle-warning">
+      <h4>Tropical Monsoon Forest</h4> 
+    </div>
+    <div class="carousel-item jungle-slide bg-subtle-info">
+      <h4>Tropical Cloud Forest</h4>
+    </div>
+  </div>
+  <div class="carousel-overlay-controls">
+    <div>
+      <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+  </div>
+</div>
+
+   <nav id="navbar-example2" class="navbar bg-1 px-3 mb-3">
+  <a class="navbar-brand" href="#">Jungle Biomes</a>
+  <ul class="nav nav-pills">
+    <li class="nav-item">
+      <a class="nav-link" href="#trforest">Forest</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#tmforest">Desert</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#tcforest">Ocean</a>
+    </li>
+  </ul>
+</nav>
+<div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" class="scrollspy-example bg-1 p-3 rounded-2" tabindex="0">
+  <div class="container">
+    <section id="trforest" class="bg-muted-success p-5 my-11">
+        <h4>Tropical Rainforest</h4>
+        <p>Found near the equator, these dense forests experience high temperatures and heavy rainfall every month, supporting the highest biodiversity on Earth</p>
+    </section>
+
+      <section id="tmforest" class="bg-muted-warning p-5 my-12">
+        <h4>Tropical Monsoon Forest</h4>
+        <p>These jungles experience torrential seasonal rains followed by a pronounced dry period, causing many trees to shed their leaves to conserve water.</p>
+    </section>
+
+    <section id="tcforest" class="bg-muted-info p-5 my-15">
+        <h4>Tropical Cloud Forest</h4>
+        <p>Located on mountainous slopes, these cooler jungles are persistently shrouded in low-level mist and fog, fostering thick growths of mosses, ferns, and orchids.</p>
+    </section>
+  </div>
+</div>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    </body>
+</html>
